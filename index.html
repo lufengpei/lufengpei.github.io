@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>卢丰沛 | 嵌入式软件工程师 · 面向消费电子和智能终端行业</title>
+<meta name="description" content="卢丰沛的技术作品集：嵌入式固件开发、FreeRTOS、STM32、边缘AI部署项目展示。">
+<style>
+  :root {
+    --ink: #1a2332;
+    --muted: #5b6a7d;
+    --accent: #185FA5;
+    --accent-soft: #E6F1FB;
+    --line: #e3e8ef;
+    --bg: #ffffff;
+    --panel: #f6f8fb;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 72px 0 48px; border-bottom: 1px solid var(--line); }
+  .badge {
+    display: inline-block; font-size: 13px; color: var(--accent);
+    background: var(--accent-soft); padding: 4px 12px; border-radius: 20px;
+    margin-bottom: 18px; font-weight: 500;
+  }
+  h1 { font-size: 38px; font-weight: 600; letter-spacing: -0.5px; line-height: 1.25; }
+  h1 span { color: var(--accent); }
+  .subtitle { font-size: 18px; color: var(--muted); margin-top: 12px; }
+  .meta { font-size: 14px; color: var(--muted); margin-top: 8px; }
+  .links { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .links a {
+    font-size: 14px; text-decoration: none; color: var(--accent);
+    border: 1px solid var(--accent); padding: 7px 16px; border-radius: 8px;
+    transition: background .15s;
+  }
+  .links a:hover { background: var(--accent-soft); }
+  section { padding: 52px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--accent); margin-bottom: 24px; font-weight: 600; }
+  h2::before { content: "▸ "; }
+  .skills { display: flex; flex-wrap: wrap; gap: 9px; }
+  .skill {
+    font-size: 13px; background: var(--panel); border: 1px solid var(--line);
+    padding: 6px 13px; border-radius: 6px; color: var(--ink);
+  }
+  .skill.hl { border-color: #b5d4f4; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+  .project { margin-bottom: 30px; }
+  .project:last-child { margin-bottom: 0; }
+  .project-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+  .project h3 { font-size: 18px; font-weight: 600; }
+  .award-tag { font-size: 12px; color: #A32D2D; background: #FCEBEB; padding: 3px 10px; border-radius: 5px; }
+  .award-tag.gold { color: #8A5A00; background: #FFF4D6; border: 1px solid #F0D48A; }
+  .demo-btn { font-size: 13px; color: var(--accent); text-decoration: none; margin-left: 14px; }
+  .project p { font-size: 14px; color: var(--muted); margin-top: 8px; }
+  .project .stack { font-size: 12px; color: var(--accent); margin-top: 8px; }
+  .project a { font-size: 13px; color: var(--accent); text-decoration: none; }
+  .project .shot { width: 100%; max-width: 420px; border-radius: 8px; border: 1px solid var(--line); margin-top: 10px; display: block; }
+  .project .shot.wide { max-width: 100%; }
+  ul.awards { list-style: none; }
+  ul.awards li { font-size: 14px; padding: 7px 0 7px 22px; position: relative; }
+  ul.awards li::before { content: "✦"; position: absolute; left: 0; color: var(--accent); }
+  .path { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 14px; }
+  .path .step { background: var(--panel); border: 1px solid var(--line); padding: 9px 15px; border-radius: 8px; }
+  .path .arrow { color: var(--accent); }
+  footer { padding: 36px 0 60px; color: var(--muted); font-size: 13px; }
+  footer a { color: var(--accent); text-decoration: none; }
+  @media (max-width: 600px) {
+    h1 { font-size: 30px; }
+    header { padding: 48px 0 36px; }
+    section { padding: 40px 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<header>
+  <div class="badge">求职意向 · 嵌入式软件工程师 · 面向消费电子和智能终端行业</div>
+  <h1>卢丰沛 <span>/ Lu Fengpei</span></h1>
+  <p class="subtitle">C/C++ · RTOS · 驱动 · 低功耗/OTA 主线，端侧 AI 为差异化专长</p>
+  <p class="meta">广西科技大学 · 物联网工程 · 2028 届 · 芯有所向，职引未来</p>
+  <div class="links">
+    <a href="https://github.com/lufengpei" target="_blank">💻 GitHub</a>
+  </div>
+</header>
+
+<section>
+  <h2>技术栈</h2>
+  <div class="skills">
+    <span class="skill hl">C / C++</span>
+    <span class="skill hl">FreeRTOS / RTOS</span>
+    <span class="skill hl">STM32</span>
+    <span class="skill hl">驱动开发</span>
+    <span class="skill hl">低功耗 / OTA</span>
+    <span class="skill">端侧 AI（差异化专长）</span>
+    <span class="skill">NanoEdge AI</span>
+    <span class="skill">INT8 量化</span>
+    <span class="skill">I2C / SPI / UART</span>
+    <span class="skill">PWM 调控</span>
+    <span class="skill">电路设计</span>
+    <span class="skill">固件调试</span>
+    <span class="skill">WiFi / 云平台</span>
+    <span class="skill">微信小程序</span>
+    <span class="skill">Git</span>
+    <span class="skill">Python / Vue 3 / TypeScript</span>
+    <span class="skill">BKT 知识追踪</span>
+  </div>
+</section>
+
+<section>
+  <h2>精选项目</h2>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>01 · 奇妙工厂：AI 学情诊断与视觉质检的 PLC 互动课件</h3>
+      <span class="award-tag gold">🏆 数媒竞赛国家三等奖</span>
+    </div>
+    <p>5 个生活化 PLC 任务 + BKT 贝叶斯学情诊断 + 可解释视觉质检。640 张样本、9 维特征、逻辑回归，128 个留出样本准确率 92.97%。单文件离线运行，零网络零上传。</p>
+    <p class="stack">Python · 逻辑回归 · BKT · Vue 3 · TypeScript · 项目负责人</p>
+    <a href="https://github.com/lufengpei/magic-factory">项目文档 →</a>
+    <a class="demo-btn" href="https://lufengpei.github.io/magic-factory/" target="_blank">▶ 在线试玩 →</a>
+  </div>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>02 · 诗境书院：以心境为入口的古诗文学习应用</h3>
+      <span class="award-tag">数媒竞赛参赛作品 · 教育科技</span>
+    </div>
+    <p>纯前端单页应用，8 个视图、33 首诗词。以心境选诗替代目录式学习，默写结果驱动 1/3/7/15/30 天间隔复习调度，8 维意象雷达可视化阅读偏好，集句自动题名。src 约 7531 行，含 6 个单元测试。</p>
+    <p class="stack">Vue 3.5 · TypeScript · Vite · TailwindCSS · ElementPlus · 间隔重复算法</p>
+    <a href="https://github.com/lufengpei/shijing-shuyuan">项目文档 →</a>
+  </div>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>03 · 智慧温室环境监测与自动控制系统</h3>
+      <span class="award-tag">系统级集成 · 实物验证</span>
+    </div>
+    <p>以 STM32F103ZET6 为核心，集成 8 类传感器（温湿度/土壤/光照/CO₂/空气质量/烟雾/pH）、4 路继电器执行器、ESP8266 上云与 4.3 寸 TFTLCD 人机界面。解决电平匹配、分压保护、引脚冲突、强弱电隔离等真实工程问题，附完整硬件连接核对表。</p>
+    <p class="stack">STM32F103ZET6 · ADC/I2C/USART/FSMC · ESP8266 · 继电器 · 传感器信号调理</p>
+    <img class="shot wide" src="docs/greenhouse-hardware-wide.jpg" alt="智慧温室硬件实物全景图（横版）">
+    <img class="shot" src="docs/greenhouse-hardware.jpg" alt="智慧温室硬件实物细节图（竖版）">
+    <a href="https://github.com/lufengpei/smart-greenhouse-stm32">项目文档 →</a>
+  </div>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>04 · 基于 ST Stellar SR5E1 的智能车：FOC 双电机 + IMU/GNSS 循迹</h3>
+      <span class="award-tag">车规级 MCU · 智能车</span>
+    </div>
+    <p>车规级 Cortex-M7 主控，HRTIM 高分辨率 PWM 驱动 FOC 双无刷电机，融合六轴 IMU 与双频 GNSS。自写 GNSS 打点存点与方位角循迹算法，8 通道虚拟示波器在线调参。从机械底盘到控制代码完整集成。</p>
+    <p class="stack">C · ARM Cortex-M7 · FOC · HRTIM · IMU660RB · 双频 GNSS · 闭环控制</p>
+    <img class="shot" src="docs/smart-car.jpg" alt="智能车实物图">
+    <a href="https://github.com/lufengpei/smart-car-stellar-sr5e1">项目文档 →</a>
+  </div>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>05 · 边缘 AI 无线充电异常检测与闭环调控系统</h3>
+      <span class="award-tag">嵌赛南部赛区二等奖</span>
+    </div>
+    <p>采集无线充电接收端电压与温度特征，部署 NanoEdge AI 分类模型，实时判定充电风险等级并自发调节发射功率。基于 STM32H743。</p>
+    <p class="stack">端侧 AI · 模型部署 · 闭环控制 · 传感器特征工程</p>
+    <a href="https://github.com/lufengpei/edge-ai-wireless-charge">项目文档 →</a>
+  </div>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>06 · 指纹鉴权无线充电系统</h3>
+      <span class="award-tag">粤嵌-软通杯校赛三等奖</span>
+    </div>
+    <p>指纹匹配用户身份，FreeRTOS 任务调度，PWM 功率调节，TFT-LCD 交互，云平台远程调整计费与功率。</p>
+    <p class="stack">FreeRTOS · 多任务调度 · PWM · 人机交互 · 云端</p>
+    <a href="https://github.com/lufengpei/fingerprint-wireless-charge">项目文档 →</a>
+  </div>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>07 · 基于 STM32F103 的手势识别智能家居</h3>
+      <span class="award-tag">大创项目 · 结题合格</span>
+    </div>
+    <p>手势识别灯控、语音指令、温湿度检测、云平台风扇控制、模拟开关窗与摄像头监控，配套微信小程序控制端。</p>
+    <p class="stack">传感器 · 感知交互 · 微信小程序 · 云平台</p>
+    <a href="https://github.com/lufengpei/gesture-smart-home">项目文档 →</a>
+  </div>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>08 · 超声波避障小车</h3>
+    </div>
+    <p>独立完成的第一个完整项目：HBuilderX 移动端、按键切换模式、超声波避障、光敏检测、蜂鸣器预警、WiFi 云端记录与指令调速。从设计到打样做成一张能用的系统。</p>
+    <p class="stack">驱动开发 · 从 0 到 1 · 打样调试</p>
+    <a href="https://github.com/lufengpei/obstacle-avoidance-car">项目文档 →</a>
+  </div>
+</section>
+
+<section>
+  <h2>荣誉与证书</h2>
+  <ul class="awards">
+    <li>🏆 全国大学生数字媒体科技作品及创意竞赛 · 国家三等奖</li>
+    <li>第九届全国大学生嵌入式芯片与系统设计竞赛 · 南部赛区二等奖</li>
+    <li>粤嵌-软通杯校赛 · 三等奖</li>
+    <li>大学生创新创业训练计划 · 结题合格</li>
+    <li>优秀班干部 · 车联网实验室 / IOT 实验室成员</li>
+  </ul>
+</section>
+
+<section>
+  <h2>职业目标</h2>
+  <p style="font-size:14px;color:var(--muted);margin-bottom:16px;">目标岗位：面向消费电子和智能终端行业 · 嵌入式软件工程师（标准职位名）。能力主线：C/C++ · RTOS · 驱动开发 · 低功耗/OTA；端侧 AI 作为差异化专长。</p>
+  <div class="path">
+    <span class="step">初级 · 独立完成模块级固件与驱动开发</span>
+    <span class="arrow">→</span>
+    <span class="step">中级 · 主导子系统与固件架构 / 低功耗方案</span>
+    <span class="arrow">→</span>
+    <span class="step">高级 · 技术专家 / 架构</span>
+  </div>
+</section>
+
+<footer>
+  联系我：<a href="https://github.com/lufengpei">GitHub @lufengpei（欢迎 Follow / 私信）</a> ·
+  本页由 GitHub Pages 免费托管。
+</footer>
+
+</div>
+
+</body>
+</html>
