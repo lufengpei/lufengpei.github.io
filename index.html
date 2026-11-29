@@ -62,6 +62,7 @@
   .project a { font-size: 13px; color: var(--accent); text-decoration: none; }
   .project .shot { width: 100%; max-width: 420px; border-radius: 8px; border: 1px solid var(--line); margin-top: 10px; display: block; }
   .project .shot.wide { max-width: 100%; }
+  .project .shot.small { max-width: 340px; }
   ul.awards { list-style: none; }
   ul.awards li { font-size: 14px; padding: 7px 0 7px 22px; position: relative; }
   ul.awards li::before { content: "✦"; position: absolute; left: 0; color: var(--accent); }
@@ -167,6 +168,7 @@
     </div>
     <p>采集无线充电接收端电压与温度特征，部署 NanoEdge AI 分类模型，实时判定充电风险等级并自发调节发射功率。基于 STM32H743。</p>
     <p class="stack">端侧 AI · 模型部署 · 闭环控制 · 传感器特征工程</p>
+    <img class="shot wide" src="docs/edge-ai-charge.jpg" alt="边缘 AI 无线充电系统电路实物图">
     <a href="https://github.com/lufengpei/edge-ai-wireless-charge">项目文档 →</a>
   </div>
 
@@ -177,6 +179,7 @@
     </div>
     <p>指纹匹配用户身份，FreeRTOS 任务调度，PWM 功率调节，TFT-LCD 交互，云平台远程调整计费与功率。</p>
     <p class="stack">FreeRTOS · 多任务调度 · PWM · 人机交互 · 云端</p>
+    <img class="shot small" src="docs/fingerprint-charge.png" alt="指纹鉴权无线充电系统实物图">
     <a href="https://github.com/lufengpei/fingerprint-wireless-charge">项目文档 →</a>
   </div>
 
@@ -187,6 +190,7 @@
     </div>
     <p>手势识别灯控、语音指令、温湿度检测、云平台风扇控制、模拟开关窗与摄像头监控，配套微信小程序控制端。</p>
     <p class="stack">传感器 · 感知交互 · 微信小程序 · 云平台</p>
+    <img class="shot wide" src="docs/gesture-home.jpg" alt="手势识别智能家居系统实物图">
     <a href="https://github.com/lufengpei/gesture-smart-home">项目文档 →</a>
   </div>
 
@@ -196,6 +200,7 @@
     </div>
     <p>独立完成的第一个完整项目：HBuilderX 移动端、按键切换模式、超声波避障、光敏检测、蜂鸣器预警、WiFi 云端记录与指令调速。从设计到打样做成一张能用的系统。</p>
     <p class="stack">驱动开发 · 从 0 到 1 · 打样调试</p>
+    <img class="shot" src="docs/obstacle-car.jpg" alt="超声波避障小车实物图">
     <a href="https://github.com/lufengpei/obstacle-avoidance-car">项目文档 →</a>
   </div>
 </section>
